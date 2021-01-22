@@ -42,7 +42,7 @@ def bisection(n):
             interval[1] = c
         else:
             interval[0] = c
-        print("x = ", c)
+        print("x =", c)
 
 def newton(n):
     xn = 0.5
